@@ -25,3 +25,7 @@
 ```bash
     docker exec -it app php artisan db:seed
 ```
+7. Выполнение тестов производится командой
+```bash
+    docker exec -it app php artisan test
+```
